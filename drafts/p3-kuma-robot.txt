@@ -78,3 +78,25 @@ genre: SF
 ミサキは宿題の手を止め、クマの背中をそっと撫でた。
 祖母は台所からその様子を見守り、湯気の立つお茶をじっと見つめていた。
 ミサキはノートをそっと閉じ、いつもより少しだけ早く布団に入る支度を始めた。
+
+---REVIEW---
+REVISE FIRST, round 3 of 3 (limit reached): total score 4+6+4=14, below the 15-point threshold, so not approved.
+
+History:
+Round 1: initial PROMPT G found 2 MAJOR (grandmother's unexplained knowledge of the recording feature; Misaki's worry about the cable causing voice loss not grounded in the established battery-death rule) → fixed.
+Round 2: PROMPT F found 3 MAJOR (no stated reason the battery died early that day; "battery dies = recording lost" premise never sourced; Kuma's own voice producing a brand-new line contradicts its established fixed-phrase nature) → fixed (added cable-fray foreshadowing, sourced the premise to the manufacturer call, added a learning-function setup).
+Round 3 (this round): all three checkers passed (D/F/G all DEFECTS: NONE on the revised text), and editor fixes were applied, but listener scores fell short of 15.
+
+Listener STOP complaints (round 3, final):
+- 冒頭(「縁側に置かれた小さなロボット、クマは…」)から数行、状況説明ばかりで話が動き出すまでが遅く、興味を引く前に飽きる。
+- 「電池が切れれば録音はすべて消えると言われたことがあるのだと、祖母は言った」など、設定をそのまま台詞や地の文で開示する説明口調が目立つ。
+- 「ミサキも、九時に寝るといい」という締めが、冒頭の「おかえり、今日は何時に寝る」を狙って回収する計算高さが透けて、素直に聞けない。
+- 「待って、純正じゃないケーブルで…」「さあ、消えたら…」のやり取りが、単一の合成音声では祖母とミサキどちらの台詞か瞬時に判別しづらい。
+- 「うちにも同じの、昔いたからさ」という店主のセリフの「同じの」が指すものが曖昧。
+- 修理窓口の事務的な説明(「修理の受付はすでに廃止されており…」)が取扱説明書のように無機質に響く。
+
+Listener MINOR complaints (round 3):
+- 「伸びをする癖」の説明が8〜9行目で二重に畳みかけられ冗長。
+- 「〜という」「〜らしい」の伝聞表現が多く単調。
+- タイトル「電池が切れる前に」が内容そのままで引きが弱い。
+- 互換ケーブルが一軒目ではないにせよあっさり見つかり、半額にまけてもらえるのは都合が良すぎる。
