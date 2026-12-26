@@ -1,0 +1,29 @@
+Usage test: headless `claude -p` reviewer vs subagent token cost
+Command: claude -p --model claude-sonnet-5 --output-format json --strict-mcp-config --tools Read --allowedTools Read --system-prompt 'Follow the request exactly.' < prompt.txt
+Input: /tmp/story/draft.txt (story minus genre line, 73 lines), read via the Read tool only.
+
+claude --version: 2.1.358 (Claude Code)
+exit code: 0
+
+usage:
+{"input_tokens": 4, "cache_creation_input_tokens": 5146, "cache_read_input_tokens": 2647, "output_tokens": 399, "output_tokens_details": {"thinking_tokens": 9}, "server_tool_use": {"web_search_requests": 0, "web_fetch_requests": 0}, "service_tier": "standard", "cache_creation": {"ephemeral_1h_input_tokens": 5146, "ephemeral_5m_input_tokens": 0}, "inference_geo": "global", "iterations": [{"input_tokens": 2, "output_tokens": 330, "cache_read_input_tokens": 2647, "cache_creation_input_tokens": 2499, "cache_creation": {"ephemeral_5m_input_tokens": 0, "ephemeral_1h_input_tokens": 2499}, "type": "message"}], "speed": "standard", "fallback_credit": null}
+
+num_turns: 2
+
+total_cost_usd: 0.0251114
+
+modelUsage:
+{"claude-sonnet-5": {"inputTokens": 4, "outputTokens": 399, "cacheReadInputTokens": 2647, "cacheCreationInputTokens": 5146, "webSearchRequests": 0, "costUSD": 0.0251114, "contextWindow": 1000000, "maxOutputTokens": 64000, "thinkingTokens": 9, "cacheCreationEphemeral5mInputTokens": 0, "cacheCreationEphemeral1hInputTokens": 5146, "canonicalModel": "claude-sonnet-5", "provider": "firstParty", "costBasis": "list"}}
+
+result (first 300 chars):
+SCORE: 7
+
+・鉢が「置き忘れ」なのに、拓海が最初から紙でやり取りを始める動機がやや弱く、なぜ放置せず頻繁に紙を挟むのか説明不足に感じました。
+・「水、週に二回」が最初と最後に回収される構成は良いですが、終盤の展開（異動・鉢を譲る）がやや急ぎ足で、感情の積み重ねが少し物足りないです。
+・妹のエピソードが都合よく解消されすぎていて、もう少し緊張や余韻があってもよかったと思います。
+・株分けのくだりが唐突に挿入されており、関係性の進展との結びつきが弱い印象です。
+・拓海の人物像(声や話し方)が終盤で急に描写されるため、もう少し早い段階で伏線が欲しかったです。
+・全体的に淡々とした進行で、クラ
+
+err.txt (first 500 chars):
+(empty — no stderr output)
