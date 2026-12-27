@@ -82,6 +82,7 @@ genre: ミステリー
 赤いペンは、今日も変わらずそこに立っていた。
 
 ---REVIEW---
+rounds: 5
 REVISE FIRST, round 3 of 3 (limit reached): total score 6+6+3=15 (listener threshold met), but PROMPT F found 1 MAJOR defect on the unchanged text, so not approved.
 
 PROMPT F (Cause check) MAJOR:
@@ -109,3 +110,5 @@ Listener MINOR complaints (round 3):
 
 Round 1: PROMPT G MAJOR(カトウが「黙って借りれば角が立たない」と考えていたが実際はユイが動揺しソウタが疑われ角が立っていた)→修正。
 Round 2: PROMPT G MAJOR(文房具店で何本も試し製造終了と言われた直後、ユイが一晩で替え芯を見つけるのは都合が良すぎる)→数日かけて探す描写に修正。
+Round 4: PROMPT Fの動機未記載MAJORを解消(責める気になれなかった直後に力になりたいと思う一文を追加)、話者タグ欠落・張り込み空振り・後日談過多を修正。SCORE A5 B4 C4 (計13)。STOP: 冒頭が長い/告白が長台詞/張り込みが退屈/モラル説教臭い結末。
+Round 5: 張り込みの空振りを削除、告白を圧縮、結末を「赤いペンを机に置く」行動に変更、容疑者検討シーンと伏線描写を追加して尺を調整。SCORE A4 B4 C4 (計12、悪化)。STOP: 謎解きまでの前置きが長い/カトウの独白が説明口調/オチの緊張感不足/気持ちの要約文が説教くさい。この路線はこれ以上伸ばさず、今回のループでは新しい題材に移る。
